@@ -2,7 +2,7 @@
 
 > A Discord bot that logs server activity into one channel: deleted and edited messages (before and after), member joins and leaves with account age, bans and unbans with the moderator and reason, and voice activity.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/logs-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/logs_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/logs-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/logs_bot.zip)
 
 **Version:** 1.1.0  
 **Language:** JavaScript  
@@ -42,6 +42,6 @@ node index.js
 بوت ديسكورد يسجّل نشاط السيرفر في روم واحد: الرسائل المحذوفة والمعدّلة (قبل وبعد)، دخول وخروج الأعضاء مع عمر الحساب، الحظر وفك الحظر مع اسم المسؤول والسبب، والنشاط الصوتي.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/logs-bot/releases)
